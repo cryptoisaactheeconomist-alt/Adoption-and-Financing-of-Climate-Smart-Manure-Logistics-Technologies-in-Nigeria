@@ -1,0 +1,12 @@
+climate-smart-agriculture
+agricultural-finance
+technology-adoption
+sustainability
+nigeria
+manure-management
+climate-finance
+smallholder-farmers
+economics
+agricultural-economics
+food-security
+climate-resilience
